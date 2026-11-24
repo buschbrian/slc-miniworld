@@ -18,3 +18,4 @@ deploy/.wrangler/
 /submissions/
 /cache/
 viewer/life.json
+/viewer/data/
